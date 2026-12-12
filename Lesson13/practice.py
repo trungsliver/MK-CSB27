@@ -57,3 +57,52 @@ print(count_students(stu2, sand2))   # Output: 3
     # - Class Card có các thuộc tính: rank (hạng bài), suit (chất bài): 2 of Hearts, Ace of Spades, v.v.
     # - Class Deck có thuộc tính: cards (danh sách các lá bài)
     # - Class Deck có các phương thức: shuffle (xáo bài), deal (chia bài), display (hiển thị)
+
+class Card:
+    def __init__(self, rank, suit):
+        self.rank = rank
+        self.suit = suit
+
+    def __str__(self):
+        return f"{self.rank} of {self.suit}"
+
+    def display_info(self):
+        return f"{self.rank} {self.suit}"
+
+class Deck:
+    ranks = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
+    suits = ['♥️', '♦️', '♣️', '♠️']
+
+    def __init__(self):
+        # Tạo danh sách các lá bài trong bộ bài
+        self.cards = []
+        # Thêm từng lá bài vào bộ bài
+        for suit in self.suits:
+            for rank in self.ranks:
+                self.cards.append(Card(rank, suit))
+
+    def display(self):
+        # Hiển thị thông tin của từng lá bài trong bộ bài
+        for card in self.cards:
+            print(card.display_info())
+
+    def shuffle(self):
+        import random
+        # Xáo trộn danh sách các lá bài trong bộ bài
+        random.shuffle(self.cards)
+
+    def deal(self):
+        # Chia bài: trả về lá bài đầu tiên trong bộ bài và loại bỏ nó khỏi bộ bài
+        if len(self.cards) > 0:
+            return self.cards.pop(0)
+        else:
+            return None
+
+# =================== TEST ===================
+deck = Deck()
+deck.display()
+deck.shuffle()
+print("After shuffling:")
+deck.display()
+for i in range(53):
+    print(f"Dealt card {i+1}:", deck.deal())
