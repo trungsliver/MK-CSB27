@@ -1,0 +1,51 @@
+============== REVIEW KIẾN THỨC ===============
+
+1. Buổi 1: Python cơ bản
+    - Variables (biến số): khái niệm, đặc điểm, quy tắc đặt tên, 2 kiểu đặt tên 
+    - Data types (kiểu dữ liệu): string, int, float, bool/boolean
+    - Operators: các phép toán cơ bản, phép so sánh, biểu thức logic
+    - if else statements (câu điều kiện): 3 dạng
+    - Vòng lặp for - while
+
+2. Buổi 2: 
+    - List/Array (danh sách): CRUD, sort, min/max,...
+    - Strings methods: substring, slice, join, strip, spliy, replace, chuẩn hóa,...
+    - Functions (hàm/chương trình con): ý nghĩa, cách dùng, parameters, return
+
+3. Buổi 3 + 4:
+    - OOP (cơ bản): khái niệm, class, object, attributes (thuộc tính), methods (hành động)
+    - 4 tính chất OOP: đóng gói, kế thừa, đa hình, trừu tượng
+    - files: đọc ghi file cơ bản
+
+4. Buổi 5: Độ phức tạp của thuật toán
+    - Khái niệm: Big O notation
+    - Phân tích hiệu quả: độ phức tạp, mức sử dụng tài nguyên
+    - Đánh giá độ phức tạp
+
+5. Buổi 6: Thuật toán tìm kiếm
+    - Tìm kiếm tuần tự / tuyến tính (linear search): O(n)
+    - Tìm kiếm nhị phân (Binary Search): O(logn)
+
+6. Buổi 7: Thuật toán sắp xếp
+    - sắp xếp nổi bọt (bubble sort)
+    - sắp xếp chèn (insertion sort)
+    - sắp xếp chọn (selection sort)
+
+7. Buổi 8 + 9: Ôn tập và kiểm tra
+
+8. Buổi 10: Dictionary, Set, Ánh xạ
+    - Cấu trúc dữ liệu set (tập hợp)
+    - Cấu trúc dữ liệu dictionary
+    - map (ánh xạ), lambda Functions
+
+9. Buổi 11: CTDL stack (xếp chồng)
+    - Nguyên tắc hoạt động: LIFO (last in first out)
+    - Các thao tác cơ bản
+    - Ứng dụng thực tế: giả lập trình duyệt (browser history)
+
+10. Buổi 12: Cấu trúc dữ liệu Queue (hàng đợi)
+    - Nguyên tắc hoạt động: FIFO - First in First out
+    - Các thao tác cơ bản trên Queue
+    - Ứng dụng thực tế: MP3 player
+
+11. Buổi 13 + 14: Ôn tập và kiểm tra
