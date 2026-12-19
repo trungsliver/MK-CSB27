@@ -1,0 +1,4 @@
+Quy tắc đặt tên folder: [Tenlop]_[HoTen]_hackathon
+Ví dụ: CSB27_DucTrung_hackathon
+
+Link đề bài: shorturl.at/qq4QE
